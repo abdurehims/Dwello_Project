@@ -3,7 +3,7 @@ import SearchBox from "./SearchBox";
 
 function Hero() {
   return (
-    <section className="bg-[#FAF4EE] relative">
+    <section className="bg-[#FAF4EE] relative pb-20">
 
       {/* Hero row: text left, image right */}
       <div className="max-w-6xl mx-auto px-10 pt-20 pb-32 flex items-center justify-between relative">
